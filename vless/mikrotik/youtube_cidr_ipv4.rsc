@@ -1,4 +1,4 @@
-# Generated at: 2026-12-02 20:47:22 UTC
+# Generated at: 2026-12-04 00:24:41 UTC
 # Original file: https://raw.githubusercontent.com/touhidurrr/iplist-youtube/refs/heads/main/lists/cidr4.txt
 # Original file: https://gist.githubusercontent.com/iamwildtuna/7772b7c84a11bf6e1385f23096a73a15/raw/04e94a85613d446632f3139ac46c6017dc840149/gistfile2.txt
 /ip firewall address-list
@@ -539,6 +539,7 @@ add list=YOUTUBE-CIDR comment=YOUTUBE-CIDR address=192.178.144.0/24
 add list=YOUTUBE-CIDR comment=YOUTUBE-CIDR address=192.178.149.0/24
 add list=YOUTUBE-CIDR comment=YOUTUBE-CIDR address=192.178.158.0/24
 add list=YOUTUBE-CIDR comment=YOUTUBE-CIDR address=192.178.164.0/24
+add list=YOUTUBE-CIDR comment=YOUTUBE-CIDR address=192.178.168.0/24
 add list=YOUTUBE-CIDR comment=YOUTUBE-CIDR address=192.178.170.0/24
 add list=YOUTUBE-CIDR comment=YOUTUBE-CIDR address=192.178.173.0/24
 add list=YOUTUBE-CIDR comment=YOUTUBE-CIDR address=192.178.174.0/24
