@@ -1,4 +1,4 @@
-# Generated at: 2026-12-06 06:35:59 UTC
+# Generated at: 2026-12-07 07:05:21 UTC
 # Original file: https://raw.githubusercontent.com/touhidurrr/iplist-youtube/refs/heads/main/lists/cidr4.txt
 # Original file: https://gist.githubusercontent.com/iamwildtuna/7772b7c84a11bf6e1385f23096a73a15/raw/04e94a85613d446632f3139ac46c6017dc840149/gistfile2.txt
 /ip firewall address-list
@@ -56,6 +56,7 @@ add list=YOUTUBE-CIDR comment=YOUTUBE-CIDR address=173.194.64.0/22
 add list=YOUTUBE-CIDR comment=YOUTUBE-CIDR address=173.194.76.0/22
 add list=YOUTUBE-CIDR comment=YOUTUBE-CIDR address=192.178.128.0/22
 add list=YOUTUBE-CIDR comment=YOUTUBE-CIDR address=192.178.152.0/22
+add list=YOUTUBE-CIDR comment=YOUTUBE-CIDR address=192.179.20.0/22
 add list=YOUTUBE-CIDR comment=YOUTUBE-CIDR address=209.85.144.0/22
 add list=YOUTUBE-CIDR comment=YOUTUBE-CIDR address=209.85.200.0/22
 add list=YOUTUBE-CIDR comment=YOUTUBE-CIDR address=209.85.232.0/22
@@ -156,7 +157,6 @@ add list=YOUTUBE-CIDR comment=YOUTUBE-CIDR address=192.178.218.0/23
 add list=YOUTUBE-CIDR comment=YOUTUBE-CIDR address=192.178.230.0/23
 add list=YOUTUBE-CIDR comment=YOUTUBE-CIDR address=192.178.238.0/23
 add list=YOUTUBE-CIDR comment=YOUTUBE-CIDR address=192.179.16.0/23
-add list=YOUTUBE-CIDR comment=YOUTUBE-CIDR address=192.179.22.0/23
 add list=YOUTUBE-CIDR comment=YOUTUBE-CIDR address=192.179.24.0/23
 add list=YOUTUBE-CIDR comment=YOUTUBE-CIDR address=199.59.148.0/23
 add list=YOUTUBE-CIDR comment=YOUTUBE-CIDR address=199.96.58.0/23
@@ -563,9 +563,9 @@ add list=YOUTUBE-CIDR comment=YOUTUBE-CIDR address=192.178.232.0/24
 add list=YOUTUBE-CIDR comment=YOUTUBE-CIDR address=192.178.234.0/24
 add list=YOUTUBE-CIDR comment=YOUTUBE-CIDR address=192.178.237.0/24
 add list=YOUTUBE-CIDR comment=YOUTUBE-CIDR address=192.179.18.0/24
-add list=YOUTUBE-CIDR comment=YOUTUBE-CIDR address=192.179.20.0/24
 add list=YOUTUBE-CIDR comment=YOUTUBE-CIDR address=192.179.26.0/24
 add list=YOUTUBE-CIDR comment=YOUTUBE-CIDR address=192.179.30.0/24
+add list=YOUTUBE-CIDR comment=YOUTUBE-CIDR address=192.179.38.0/24
 add list=YOUTUBE-CIDR comment=YOUTUBE-CIDR address=193.109.164.0/24
 add list=YOUTUBE-CIDR comment=YOUTUBE-CIDR address=194.78.0.0/24
 add list=YOUTUBE-CIDR comment=YOUTUBE-CIDR address=196.49.8.0/24
