@@ -1,4 +1,4 @@
-# Generated at: 2026-12-11 14:15:22 UTC
+# Generated at: 2026-12-12 14:08:25 UTC
 # Original file: https://raw.githubusercontent.com/KostikShutov/iplist-jetbrains/refs/heads/main/lists/cidr4.txt
 /ip firewall address-list
 add list=JETBRAINS-CIDR comment=JETBRAINS-CIDR address=34.240.60.0/23
